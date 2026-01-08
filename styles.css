@@ -1,0 +1,254 @@
+/* RESET GLOBAL */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ESTILOS BASE */
+body {
+    background-color: #ffffff;
+    color: #1b3022;
+    font-family: "JetBrains Mono", serif;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background-color: #1b3022;
+    padding: 20px;
+    text-align: center;
+}
+
+header img {
+    width: 120px;
+    height: auto;
+    max-width: 100%;
+    margin-bottom: 10px;
+}
+
+header h1 {
+    color: #81bf40;
+    font-size: 2.5rem;
+}
+
+/* NAVEGACIÓN */
+nav {
+    background-color: #81bf40;
+    padding: 10px 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* CONTENIDO PRINCIPAL */
+main {
+    padding: 40px 10%;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+h2 {
+    border-bottom: 2px solid #1b3022;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    color: #81bf40;
+}
+
+/* FLEXBOX CATEGORÍAS */
+.inicio {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* TARJETAS DE CATEGORÍA */
+.categoria-item {
+    flex: 1;
+    border: 1px solid #d8e3dc;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.categoria-item:hover {
+    transform: scale(1.02);
+}
+
+.categoria-item img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ENLACES DE TARJETAS */
+.categoria-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* BOTONES */
+button,
+.btn-comprar {
+    background-color: #409167;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+button:hover,
+.btn-comprar:hover {
+    background-color: #2d6a4f;
+}
+
+/* PÁGINAS DE OFERTAS - DETALLE DE PRODUCTO */
+.detalle-producto {
+    max-width: 600px;
+    margin: auto;
+    text-align: center;
+    padding: 20px;
+}
+
+.detalle-producto img {
+    max-width: 100%;
+    height: auto;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+.detalle-producto p {
+    margin-bottom: 15px;
+}
+
+.precio {
+    font-size: 1.4rem;
+    color: #409167;
+}
+
+.disponibilidad {
+    font-weight: bold;
+}
+
+.valoraciones {
+    margin: 20px 0;
+    font-style: italic;
+}
+
+/* FOOTER */
+footer {
+    background-color: #1b3022;
+    color: #d8e3dc;
+    padding: 40px 10%;
+    margin-top: 40px;
+}
+
+.footer-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-brand {
+    flex: 1;
+}
+
+.logo-footer {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #81bf40;
+}
+
+.footer-contacto {
+    flex: 1;
+    max-width: 300px;
+}
+
+.footer-contacto h2 {
+    margin-bottom: 20px;
+    color: #81bf40;
+}
+
+.contacto-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.contacto-item img {
+    width: 26px;
+    height: auto;
+}
+
+/* LEGAL */
+.legal {
+    margin-top: 30px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.legal a {
+    color: #81bf40;
+    text-decoration: none;
+}
+
+.legal a:hover {
+    text-decoration: underline;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    main {
+        padding: 20px 5%;
+    }
+
+    .fila-flexible {
+        flex-direction: column;
+    }
+
+    .footer-info {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .contacto-item {
+        justify-content: center;
+    }
+
+    .detalle-producto {
+        padding: 10px;
+    }
+}
