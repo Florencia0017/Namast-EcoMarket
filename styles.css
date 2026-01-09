@@ -81,7 +81,7 @@ h2 {
     gap: 20px;
 }
 
-/* TARJETAS DE CATEGORÍA */
+/* CATEGORÍAS */
 .categoria-item {
     flex: 1;
     border: 1px solid #d8e3dc;
@@ -99,9 +99,10 @@ h2 {
 .categoria-item img {
     max-width: 100%;
     height: auto;
+    
 }
 
-/* ENLACES DE TARJETAS */
+/* ENLACES CATEGORIAS */
 .categoria-link {
     text-decoration: none;
     color: inherit;
@@ -126,6 +127,13 @@ button:hover,
 }
 
 /* PÁGINAS DE OFERTAS - DETALLE DE PRODUCTO */
+.oferta-dos {
+    width: 350px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
 .detalle-producto {
     max-width: 600px;
     margin: auto;
@@ -222,6 +230,11 @@ footer {
     text-decoration: underline;
 }
 
+.fila-flexible {
+    display: flex;
+    gap: 20px;
+    align-items: stretch;
+}
 /* RESPONSIVE */
 @media (max-width: 600px) {
 
